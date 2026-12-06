@@ -8,6 +8,8 @@ full name, until the purge.
 
 Odin compiled to `js_wasm32`, drawn on a 2D canvas. Started December 6, 2026; first playable.
 
+**Play it:** https://playdeezgames.github.io/shirley-among-the-stars/
+
 ## Build and run
 
 ```bash

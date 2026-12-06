@@ -42,7 +42,8 @@ position (x * 1000 + y) for scripted taps.
 ## Release and safety rules (from the vault's `Home.md`)
 
 - Never `git push` or ship unless the user says so ("push" means `git push`; "ship" means itch.io).
-- GitHub Pages is the default: the repo has no GitHub remote yet. Creating it, making it public and
-  enabling Pages are the user's call. When they say so: `tools/pages.sh`, commit `docs/`, push.
+- GitHub Pages: the repo is public (https://github.com/playdeezgames/shirley-among-the-stars) and Pages
+  serves `main` `/docs` at https://playdeezgames.github.io/shirley-among-the-stars/ (since December 6,
+  2026). To update it, run `tools/pages.sh`, commit `docs/`, and push only when the user says push.
 - itch.io material (`ITCH_DESCRIPTION.md`, cover, screenshots, `tools/ship.sh`, `shippit.sh`) is made
   only when the user decides the game goes to itch.io. Anything an AI agent posts there says so.
