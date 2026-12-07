@@ -807,6 +807,7 @@ choose_dorsey :: proc(g: ^Game, item: int) {
 			add_complaint(g, 2)
 		}
 	case: // "Shirley"
+		g.shirleys += 1
 		if g.purge {
 			g.crashed = true
 			g.then = .Win

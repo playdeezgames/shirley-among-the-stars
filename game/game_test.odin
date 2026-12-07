@@ -188,9 +188,11 @@ three_crew_open_the_door_and_shirley_wins :: proc(t: ^testing.T) {
 	testing.expect(t, g.purge_t < PURGE_TIME - PURGE_PENALTY + 1)
 	dismiss(&g)
 	try_talk(&g)
+	before := g.shirleys
 	choose(&g, 2)
 	dismiss(&g)
 	testing.expect_value(t, g.phase, Phase.Won)
+	testing.expect_value(t, g.shirleys, before + 1) // calling Dorsey Shirley counts
 }
 
 @(test)

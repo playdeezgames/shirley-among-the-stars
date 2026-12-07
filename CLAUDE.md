@@ -45,5 +45,9 @@ position (x * 1000 + y) for scripted taps.
 - GitHub Pages: the repo is public (https://github.com/playdeezgames/shirley-among-the-stars) and Pages
   serves `main` `/docs` at https://playdeezgames.github.io/shirley-among-the-stars/ (since December 6,
   2026). To update it, run `tools/pages.sh`, commit `docs/`, and push only when the user says push.
-- itch.io material (`ITCH_DESCRIPTION.md`, cover, screenshots, `tools/ship.sh`, `shippit.sh`) is made
-  only when the user decides the game goes to itch.io. Anything an AI agent posts there says so.
+- itch.io: first release booked for January 1, 2027 (Coxswain #69). Release layout per the vault's
+  Release standard: `ITCH_DESCRIPTION.md`, `assets/cover.png` and `assets/screenshots/` (both made by
+  `tools/make_shots.sh`, which injects `tools/shots.js` into a copy of the build and uses headless Chrome
+  and Pillow), `devlog/20270101/`, `tools/ship.sh` (TARGET `thegrumpygamedev/shirley-among-the-stars:html`)
+  and the `shippit.sh` wrapper, which pushes only with `--push`. Drafts need the user's approval; ship only
+  on the user's "ship", after `ship_today` in Coxswain. Anything an AI agent posts there says so.
