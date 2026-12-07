@@ -1,7 +1,7 @@
 # itch.io page copy: Shirley Among the Stars
 
 Page: https://thegrumpygamedev.itch.io/shirley-among-the-stars (not created yet; first release booked in Coxswain for January 1, 2027 (#69); ship only on the user's "ship").
-**Draft, written December 7, 2026; not yet approved by the user.** Pasted in by hand; nothing here is published by the repo. Cover: `assets/cover.png` (630 by 500, the deck with the title on a band; `tools/make_shots.sh` regenerates it). Screenshots: `assets/screenshots/01-title.png` to `05-am-i-shirley.png` (the game's canvas at 3x, 720 by 576).
+**Draft, written December 7, 2026; approved by the user December 7, 2026 ("Approve both drafts").** Pasted in by hand; nothing here is published by the repo. Cover: `assets/cover.png` (630 by 500, the deck with the title on a band; `tools/make_shots.sh` regenerates it). Screenshots: `assets/screenshots/01-title.png` to `05-am-i-shirley.png` (the game's canvas at 3x, 720 by 576).
 
 ## Short description (the one-line field)
 
