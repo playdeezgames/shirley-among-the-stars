@@ -1,6 +1,6 @@
 # itch.io page copy: Shirley Among the Stars
 
-Page: https://thegrumpygamedev.itch.io/shirley-among-the-stars (not created yet; first release booked in Coxswain for January 1, 2027 (#69); ship only on the user's "ship").
+Page: https://thegrumpygamedev.itch.io/shirley-among-the-stars (Public; first release shipped December 19, 2026, Coxswain #69, moved up from January 1, 2027 at the user's word).
 **Draft, written December 7, 2026; approved by the user December 7, 2026 ("Approve both drafts").** Pasted in by hand; nothing here is published by the repo. Cover: `assets/cover.png` (630 by 500, the deck with the title on a band; `tools/make_shots.sh` regenerates it). Screenshots: `assets/screenshots/01-title.png` to `05-am-i-shirley.png` (the game's canvas at 3x, 720 by 576).
 
 ## Short description (the one-line field)
@@ -42,8 +42,8 @@ Arrows or WASD move; Space, Enter or E talks and confirms; Escape backs out. Or 
 - Kind of project: HTML. Tick "played in the browser". Uploads: only the `html` channel.
 - Embed: "Click to launch in fullscreen" (the user's rule for every game, November 13, 2026). Mobile friendly: yes, landscape orientation.
 - External link: `Latest version (GitHub Pages)` to https://playdeezgames.github.io/shirley-among-the-stars/
-- Classification: Games. Genre: Simulation (the user may prefer another).
+- Classification: Games. Genre: Puzzle (the user's pick, December 19, 2026).
 - Tags: comedy, funny, memory, space, aliens, retro, 1970s, touch, short.
 - AI disclosure field: Yes (Code, Graphics, Sound, Text).
-- Pricing: the user's call (other first releases have been free).
+- Pricing: free, No payments (the user, December 19, 2026).
 - No feedback form on the page yet (needs a LootLocker game; the user's call).

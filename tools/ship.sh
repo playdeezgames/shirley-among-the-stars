@@ -2,7 +2,7 @@
 # Prepares the itch.io html build: tests, a size-optimised web build, a zip. Pushes ONLY with --push.
 # Never commits, never deletes anything but its own zip. Usage: tools/ship.sh [--push]
 # Page: https://thegrumpygamedev.itch.io/shirley-among-the-stars
-# The page does not exist yet (first release booked for January 1, 2027, Coxswain #69); create it with this slug. One ship a day.
+# The page does not exist yet (first release December 19, 2026, Coxswain #69); create it with this slug. One ship a day.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 TARGET="thegrumpygamedev/shirley-among-the-stars:html"

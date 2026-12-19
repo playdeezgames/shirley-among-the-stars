@@ -1,6 +1,6 @@
 # Shirley Among the Stars is on itch.io
 
-*Draft for January 1, 2027 (not for the post: this line). Post type: Major update or launch. For the picture, use itch's hosted copy of the page's `02-dont-call-me-shirley.png` screenshot once the page has it (compare it by checksum with `assets/screenshots/02-dont-call-me-shirley.png`). Written December 7, 2026; approved by the user December 7, 2026 ("Approve both drafts").*
+*Draft for January 1, 2027, moved to December 19, 2026 at the user's word (not for the post: this line). Post type: Major update or launch. For the picture, use itch's hosted copy of the page's `02-dont-call-me-shirley.png` screenshot once the page has it (compare it by checksum with `assets/screenshots/02-dont-call-me-shirley.png`). Written December 7, 2026; approved by the user December 7, 2026 ("Approve both drafts").*
 
 Shirley Among the Stars has been playable on GitHub Pages since December 6. Today it gets a page here too.
 
