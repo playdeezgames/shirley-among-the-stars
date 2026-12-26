@@ -1,7 +1,7 @@
 # Shirley Among the Stars: design record
 
 Started December 6, 2026. The vault note is `splorr/Games/Shirley Among the Stars.md`; the idea's history
-is `splorr/Concepts/Shirley.md`.
+is in its "The original idea" section.
 
 ## The user's decisions
 
