@@ -338,7 +338,15 @@ draw :: proc() {
 		alien(cx - 6, 112, 1, 0)
 		wrap(cx, 140, 220, "Your Earth briefing tape survived one word for humans: Shirley.", INK, true)
 		blink := int(g.anim * 2) % 2 == 0
-		draw_text(cx, 178, "Enter or tap to report aboard", blink ? GREEN : DIM, 1, true)
+		draw_text(cx, 171, "Enter or tap to report aboard", blink ? GREEN : DIM, 1, true)
+		draw_text(cx, 187, "Down, or tap here: about", DIM, 1, true)
+	case .About:
+		stars(g, 70)
+		draw_text(cx, 30, "ABOUT", ORANGE, 2, true)
+		y := wrap(cx, 52, 220, "Shirley Among the Stars, a SPLORR!! game by TheGrumpyGameDev.", INK, true)
+		y = wrap(cx, y + 6, 220, "Made with an AI agent, Claude Code. It wrote the code, drew the crew, the alien and Dorsey, made the sounds and drafted the text, at the author's direction.", INK, true)
+		y = wrap(cx, y + 6, 220, "Font: m5x7 by Daniel Linssen (CC0). Built with Odin.", DIM, true)
+		draw_text(cx, 176, "Enter or tap", GREEN, 1, true)
 	case .Shift_Intro:
 		stars(g, 40)
 		draw_text(cx, 34, cat(a[:], "SHIFT ", game.itoa(b[:], g.shift)), ORANGE, 2, true)

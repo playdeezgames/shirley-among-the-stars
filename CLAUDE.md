@@ -33,6 +33,15 @@ python3 -m http.server -d build/web 8061
 `memory.exports.qa_advance(secs)` steps the game, and `qa_crew_at(i)` gives a crew member's drawn
 position (x * 1000 + y) for scripted taps.
 
+## OpenGame (prepared December 31, 2026)
+
+- `opengame.json` holds the page details; `tools/opengame.sh` builds `build/opengame/`: the shipping build
+  without the footer (`pages:start` to `pages:end` in `web/index.html`), with stars filling the window. The
+  credits and the AI statement are on the title's About screen (Down, or a tap on its line).
+- `tools/make_art.sh` makes `assets/opengame/`: the banner and four gallery shots (`tools/make_art.mjs`,
+  which replays the scenes of `tools/shots.js`).
+- `opengame deploy` publishes by itself once review passes: it needs the user's yes every time.
+
 ## External resources
 
 - **Vault:** `/home/yermom/git/bok-of-splorr/splorr` (read `Home.md` first for the standing rules, then

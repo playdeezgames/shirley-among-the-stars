@@ -128,6 +128,7 @@ Dir :: enum i32 {
 
 Phase :: enum {
 	Title,
+	About, // credits and the AI statement, from the title
 	Shift_Intro,
 	Purge_Intro,
 	Play,
@@ -823,7 +824,13 @@ choose_dorsey :: proc(g: ^Game, item: int) {
 
 input :: proc(g: ^Game, a: Action) {
 	switch g.phase {
+	case .About:
+		if a == .Confirm || a == .Back {g.phase = .Title}
 	case .Title, .Won, .Lost:
+		if g.phase == .Title && a == .Down {
+			g.phase = .About
+			return
+		}
 		if a == .Confirm {
 			g^ = new_game(next(&g.rng))
 		}
@@ -902,10 +909,16 @@ try_step :: proc(g: ^Game, d: Dir) {
 	if walkable(g, n.x, n.y) {step_to(m, n)}
 }
 
+ABOUT_Y :: 177 // the title's "About" line: a tap from here down opens it
+
 // A tap or click in logical pixels.
 click :: proc(g: ^Game, x, y: int) {
 	switch g.phase {
-	case .Title, .Won, .Lost, .Shift_Intro, .Purge_Intro:
+	case .Title, .About, .Won, .Lost, .Shift_Intro, .Purge_Intro:
+		if g.phase == .Title && y >= ABOUT_Y {
+			input(g, .Down)
+			return
+		}
 		input(g, .Confirm)
 		return
 	case .Play:

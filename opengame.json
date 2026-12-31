@@ -1,0 +1,13 @@
+{
+  "title": "Shirley Among the Stars",
+  "tagline": "Call the crew Shirley to learn their names. They hate it. Then call the ship's computer Shirley, too.",
+  "description": "A comedy memory game about names. You are an alien exchange officer on a 1970s deep-space hauler, and only one word for addressing humans survived your briefing tape: Shirley. The crew only work for someone who uses their real name, and the only way to learn it is to call them Shirley and be put right. Every correction goes in the complaint log. Get the shift's jobs done, then report to the ship's master intelligence, Sugar Pimp Dorsey, by its full name. Five shifts; crew transfer out and strangers come aboard. Fill the log, or finish the last shift, and Dorsey starts a purge. Arrows or WASD move; Space, Enter or E talks; Escape backs out. Or click where to walk and who to talk to. A gamepad works too. Made by TheGrumpyGameDev with an AI agent (Claude Code), which wrote the code, drew the art, made the sounds and drafted the text at the author's direction.",
+  "genre": "puzzle-casual",
+  "kind": "game",
+  "controls": ["keyboard", "mouse", "gamepad"],
+  "players": "single",
+  "build": {
+    "command": "tools/opengame.sh",
+    "output": "build/opengame"
+  }
+}

@@ -232,3 +232,20 @@ tapping_a_distant_crew_member_walks_over_and_talks :: proc(t: ^testing.T) {
 	testing.expect_value(t, g.menu, Menu.Crew)
 	testing.expect_value(t, g.menu_crew, 0)
 }
+
+@(test)
+about_opens_from_the_title_and_goes_back :: proc(t: ^testing.T) {
+	g := title(7)
+	input(&g, .Down)
+	testing.expect_value(t, g.phase, Phase.About)
+	input(&g, .Down) // nothing further down
+	testing.expect_value(t, g.phase, Phase.About)
+	input(&g, .Back)
+	testing.expect_value(t, g.phase, Phase.Title)
+	click(&g, LOGICAL_W / 2, ABOUT_Y)
+	testing.expect_value(t, g.phase, Phase.About)
+	click(&g, LOGICAL_W / 2, ABOUT_Y) // a tap anywhere closes it
+	testing.expect_value(t, g.phase, Phase.Title)
+	click(&g, LOGICAL_W / 2, ABOUT_Y - 1) // above the line starts the game
+	testing.expect_value(t, g.phase, Phase.Shift_Intro)
+}
